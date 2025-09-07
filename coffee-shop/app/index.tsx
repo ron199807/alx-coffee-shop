@@ -7,7 +7,7 @@ export default function Index() {
     const timer = setTimeout(() => {
       // Navigate to onboarding screen after 2 seconds
       router.replace("/onboardingScreen");
-    }, 2000);
+    }, 5000);
 
     // Clean up the timer if component unmounts
     return () => clearTimeout(timer);
